@@ -1,0 +1,17 @@
+{
+  "name": "Tip Tally",
+  "short_name": "Tip Tally",
+  "description": "Track your tips and earnings with style",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#fdf2f8",
+  "theme_color": "#ec4899",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

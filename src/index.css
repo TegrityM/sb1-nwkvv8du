@@ -1,0 +1,29 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-gradient-to-b from-pink-50 to-purple-50;
+    font-family: 'Playfair Display', serif;
+  }
+}
+
+@layer components {
+  .ios-input {
+    @apply w-full px-4 py-3 rounded-2xl border-0 bg-white/80 backdrop-blur-sm shadow-sm focus:ring-2 focus:ring-pink-400 focus:outline-none transition-all;
+  }
+
+  .ios-card {
+    @apply bg-white/90 backdrop-blur-sm rounded-3xl shadow-lg border border-white/50;
+  }
+
+  .ios-button {
+    @apply rounded-2xl bg-gradient-to-r from-pink-500 to-purple-500 text-white font-medium shadow-lg 
+    hover:from-pink-600 hover:to-purple-600 active:scale-[0.98] transition-all duration-200;
+  }
+
+  .sparkle-decoration {
+    @apply absolute text-pink-300/30 pointer-events-none;
+  }
+}
